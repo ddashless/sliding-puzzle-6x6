@@ -1,0 +1,744 @@
+== top a0
+hard A states 28, listed B states from value 260, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 0 of 20
+second-part walks for unlisted states 349463507
+main loop 739 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 8550 7658 10987003 1942073 | 0
+target 368: hard A states 28 (16 after mirror), complete states carried back 81818052, not cleared by other walks of the same order 14184798, walks tried 19885487, LEFT 1239514
+tested 1239514, still above 368: 2176, 115.2 s, nodes 36550696 walks 37850675
+results: 341:7 343:17 345:75 346:1 347:238 348:4 349:727 350:28 351:2144 352:121 353:5406 354:391 355:12615 356:1437 357:26085 358:4113 359:49793 360:10621 361:84211 362:25387 363:131899 364:53644 365:201517 366:105634 367:315312 368:205911 369:477 370:1445 371:22 372:205 374:27
+depth of success, by tens: 0:1229854 10:7326 20:158
+tested 2176, still above 368: 14, 204.6 s, nodes 71320327 walks 73515185
+results: 361:1 363:5 364:15 365:60 366:152 367:433 368:1496 370:14
+depth of success, by tens: 0:202 10:1794 20:143 30:18 40:3 60:2
+tested 14, still above 368: 0, 40.1 s, nodes 10034458 walks 11197220
+results: 368:14
+depth of success, by tens: 10:1 20:11 30:2
+DONE, left 0
+== top a1
+hard A states 28, listed B states from value 260, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 1 of 20
+second-part walks for unlisted states 339642542
+main loop 689 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 36889 26167 13621854 2518324 | 0
+target 368: hard A states 28 (13 after mirror), complete states carried back 70733840, not cleared by other walks of the same order 17698889, walks tried 24856457, LEFT 1495655
+tested 1495655, still above 368: 2964, 139.8 s, nodes 46909999 walks 47698590
+results: 339:4 341:13 343:79 344:7 345:288 346:20 347:834 348:66 349:2219 350:203 351:5507 352:512 353:11668 354:1413 355:22644 356:3649 357:39463 358:8952 359:63695 360:20135 361:95705 362:42458 363:140302 364:79848 365:209388 366:145497 367:336106 368:262016 369:1648 370:988 371:207 372:88 373:29 374:4
+depth of success, by tens: 0:1482520 10:10038 20:133
+tested 2964, still above 368: 310, 134.7 s, nodes 55888599 walks 51483192
+results: 359:1 361:1 362:1 363:10 364:3 365:123 366:81 367:1524 368:910 369:207 370:85 371:18
+depth of success, by tens: 0:148 10:2219 20:281 30:6
+tested 310, still above 368: 16, 128.2 s, nodes 54250387 walks 47145692
+results: 363:3 365:14 366:8 367:193 368:76 369:15 370:1
+depth of success, by tens: 10:154 20:109 30:30 40:1
+tested 16, still above 368: 0, 42.8 s, nodes 11928152 walks 13353192
+results: 365:1 367:14 368:1
+depth of success, by tens: 20:15 30:1
+DONE, left 0
+== top a2
+hard A states 28, listed B states from value 260, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 2 of 20
+second-part walks for unlisted states 240889196
+main loop 536 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 18476 16175 9082336 1681319 | 0
+target 368: hard A states 28 (14 after mirror), complete states carried back 70252093, not cleared by other walks of the same order 11849483, walks tried 16769810, LEFT 1051177
+tested 1051177, still above 368: 814, 66.7 s, nodes 19543147 walks 20271017
+results: 337:1 339:6 341:32 342:3 343:114 344:8 345:365 346:16 347:995 348:61 349:2494 350:200 351:5656 352:566 353:11037 354:1529 355:21046 356:3582 357:36938 358:7162 359:59843 360:13835 361:90992 362:24348 363:128589 364:38654 365:180171 366:60651 367:262455 368:99014 369:455 370:298 371:46 372:14 373:1
+depth of success, by tens: 0:1048074 10:2226 20:63
+tested 814, still above 368: 27, 29.0 s, nodes 10395897 walks 10157574
+results: 362:1 363:8 364:2 365:42 366:26 367:432 368:276 369:20 370:7
+depth of success, by tens: 0:173 10:542 20:71 30:1
+tested 27, still above 368: 1, 11.3 s, nodes 3780634 walks 3566258
+results: 365:1 366:1 367:18 368:6 369:1
+depth of success, by tens: 0:1 10:15 20:10
+tested 1, still above 368: 0, 6.9 s, nodes 353496 walks 508532
+results: 367:1
+depth of success, by tens: 10:1
+DONE, left 0
+== top a3
+hard A states 28, listed B states from value 260, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 3 of 20
+second-part walks for unlisted states 297214333
+main loop 557 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 22548 18419 11463363 2039587 | 0
+target 368: hard A states 28 (16 after mirror), complete states carried back 83075411, not cleared by other walks of the same order 14810186, walks tried 20748933, LEFT 1266269
+tested 1266269, still above 368: 1635, 102.5 s, nodes 32357207 walks 33796424
+results: 341:2 343:21 344:2 345:64 346:21 347:216 348:50 349:623 350:206 351:1716 352:616 353:4373 354:1628 355:9964 356:4115 357:20892 358:9800 359:41395 360:20833 361:76214 362:37316 363:133199 364:59207 365:227213 366:88163 367:390359 368:136426 369:1234 370:282 371:96 372:20 373:2 374:1
+depth of success, by tens: 0:1258727 10:5814 20:93
+tested 1635, still above 368: 123, 78.3 s, nodes 30960807 walks 28770514
+results: 361:1 363:9 364:2 365:112 366:14 367:1113 368:261 369:93 370:26 371:4
+depth of success, by tens: 0:163 10:1136 20:206 30:7
+tested 123, still above 368: 3, 52.2 s, nodes 20474284 walks 18278976
+results: 363:1 364:1 365:7 366:3 367:86 368:22 369:3
+depth of success, by tens: 0:3 10:58 20:47 30:10 50:2
+tested 3, still above 368: 0, 15.2 s, nodes 2659920 walks 2821765
+results: 367:3
+depth of success, by tens: 20:3
+DONE, left 0
+== top a4
+hard A states 28, listed B states from value 260, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 4 of 20
+second-part walks for unlisted states 266998809
+main loop 466 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 22525 19532 7743441 1528630 | 0
+target 368: hard A states 28 (15 after mirror), complete states carried back 77921111, not cleared by other walks of the same order 10400707, walks tried 15292720, LEFT 1086579
+tested 1086579, still above 368: 1055, 77.1 s, nodes 23749717 walks 24321483
+results: 339:2 340:1 341:16 343:76 344:22 345:236 346:77 347:822 348:248 349:2202 350:638 351:4997 352:1563 353:10408 354:3262 355:19886 356:6933 357:34261 358:12533 359:54820 360:21707 361:82837 362:33436 363:120969 364:47558 365:178478 366:68031 367:276220 368:103285 369:732 370:232 371:85 372:6
+depth of success, by tens: 0:1081888 10:3528 20:108
+tested 1055, still above 368: 32, 37.8 s, nodes 13900443 walks 13865892
+results: 361:1 363:4 364:1 365:74 366:27 367:721 368:195 369:17 370:15
+depth of success, by tens: 0:143 10:765 20:112 30:3
+tested 32, still above 368: 0, 13.0 s, nodes 3715870 walks 4128624
+results: 365:2 367:15 368:15
+depth of success, by tens: 10:19 20:13
+DONE, left 0
+== top a5
+hard A states 28, listed B states from value 260, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 5 of 20
+second-part walks for unlisted states 347825106
+main loop 606 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 30148 27231 14959441 2666562 | 0
+target 368: hard A states 28 (19 after mirror), complete states carried back 102916999, not cleared by other walks of the same order 19380439, walks tried 27280161, LEFT 1697057
+tested 1697057, still above 368: 1998, 147.6 s, nodes 43689874 walks 48275264
+results: 338:1 340:7 341:3 342:29 343:16 344:68 345:58 346:249 347:208 348:616 349:753 350:1481 351:2068 352:3161 353:4941 354:6539 355:10743 356:12497 357:21917 358:22142 359:42477 360:37623 361:80527 362:62016 363:147520 364:96499 365:265167 366:151456 367:484663 368:239614 369:1491 370:363 371:137 372:7
+depth of success, by tens: 0:1684323 10:10598 20:138
+tested 1998, still above 368: 160, 90.2 s, nodes 34118799 walks 33157150
+results: 363:8 364:2 365:115 366:37 367:1355 368:321 369:144 370:10 371:6
+depth of success, by tens: 0:172 10:1452 20:209 30:5
+tested 160, still above 368: 22, 106.6 s, nodes 50111280 walks 38738215
+results: 364:1 365:6 367:122 368:9 369:22
+depth of success, by tens: 0:1 10:71 20:28 30:25 40:12 50:1
+tested 22, still above 368: 0, 47.1 s, nodes 10065771 walks 13370906
+results: 365:2 367:20
+depth of success, by tens: 10:6 20:16
+DONE, left 0
+== top a6
+hard A states 27, listed B states from value 260, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 6 of 20
+second-part walks for unlisted states 270920971
+main loop 483 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 23167 19707 8492055 1509740 | 0
+target 368: hard A states 27 (17 after mirror), complete states carried back 86972352, not cleared by other walks of the same order 11125454, walks tried 15983004, LEFT 1080785
+tested 1080785, still above 368: 979, 78.3 s, nodes 23224936 walks 24998771
+results: 341:4 342:2 343:18 344:10 345:77 346:33 347:345 348:132 349:987 350:350 351:2633 352:915 353:6191 354:2280 355:13440 356:5191 357:24904 358:10899 359:42155 360:21366 361:67859 362:37761 363:103434 364:61808 365:161433 366:97749 367:262758 368:155072 369:770 370:148 371:56 372:5
+depth of success, by tens: 0:1076035 10:3696 20:75
+tested 979, still above 368: 53, 43.0 s, nodes 15903608 walks 15658473
+results: 363:7 365:89 366:8 367:680 368:142 369:47 370:3 371:3
+depth of success, by tens: 0:149 10:678 20:97 30:2
+tested 53, still above 368: 2, 30.2 s, nodes 12480559 walks 10586590
+results: 365:2 367:46 368:3 369:2
+depth of success, by tens: 10:25 20:17 30:7 50:1 60:1
+tested 2, still above 368: 0, 12.4 s, nodes 1118938 walks 1351249
+results: 367:2
+depth of success, by tens: 10:1 20:1
+DONE, left 0
+== top a7
+hard A states 27, listed B states from value 260, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 7 of 20
+second-part walks for unlisted states 216923592
+main loop 414 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 33349 28917 6781976 1418135 | 0
+target 368: hard A states 27 (15 after mirror), complete states carried back 74506948, not cleared by other walks of the same order 9197367, walks tried 13573921, LEFT 934990
+tested 934990, still above 368: 505, 45.0 s, nodes 13062894 walks 13012014
+results: 339:2 341:11 342:1 343:61 344:2 345:195 346:10 347:747 348:45 349:2067 350:131 351:5518 352:492 353:12186 354:1362 355:24252 356:3344 357:41618 358:7199 359:63593 360:13787 361:88805 362:23190 363:113464 364:36414 365:148192 366:56436 367:204796 368:86565 369:438 370:52 371:15
+depth of success, by tens: 0:932987 10:1452 20:46
+tested 505, still above 368: 8, 16.9 s, nodes 5398206 walks 6004848
+results: 363:7 365:54 366:4 367:384 368:48 369:8
+depth of success, by tens: 0:69 10:404 20:22 30:2
+tested 8, still above 368: 0, 2.9 s, nodes 529493 walks 580388
+results: 365:1 367:7
+depth of success, by tens: 0:1 10:6 20:1
+DONE, left 0
+== top a8
+hard A states 27, listed B states from value 260, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 8 of 20
+second-part walks for unlisted states 231610538
+main loop 418 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 28966 24601 7181610 1475169 | 0
+target 368: hard A states 27 (15 after mirror), complete states carried back 72891675, not cleared by other walks of the same order 9697347, walks tried 14265254, LEFT 987001
+tested 987001, still above 368: 509, 54.5 s, nodes 14435198 walks 15717650
+results: 339:1 340:2 341:3 342:3 343:25 344:29 345:83 346:102 347:333 348:284 349:1030 350:776 351:2671 352:1949 353:6252 354:4222 355:13329 356:8418 357:25373 358:14915 359:44537 360:22763 361:73556 362:32070 363:113311 364:43330 365:172348 366:58566 367:264345 368:81866 369:487 370:8 371:14
+depth of success, by tens: 0:983638 10:2820 20:34
+tested 509, still above 368: 2, 21.8 s, nodes 6838988 walks 7534140
+results: 363:4 364:1 365:41 366:1 367:454 368:6 369:2
+depth of success, by tens: 0:59 10:376 20:72
+tested 2, still above 368: 0, 3.2 s, nodes 490489 walks 483443
+results: 365:1 367:1
+depth of success, by tens: 20:2
+DONE, left 0
+== top a9
+hard A states 27, listed B states from value 260, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 9 of 20
+second-part walks for unlisted states 200030988
+main loop 452 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 18922 16659 6545927 1367779 | 0
+target 368: hard A states 27 (14 after mirror), complete states carried back 68388123, not cleared by other walks of the same order 8781590, walks tried 12734099, LEFT 832303
+tested 832303, still above 368: 235, 35.3 s, nodes 8722413 walks 9349998
+results: 339:2 341:11 343:28 344:5 345:122 346:28 347:430 348:84 349:1332 350:243 351:3505 352:766 353:8049 354:1974 355:16556 356:4064 357:30074 358:7867 359:49850 360:13944 361:74585 362:22427 363:102660 364:34204 365:138419 366:51025 367:192022 368:77792 369:74 370:158 372:3
+depth of success, by tens: 0:831006 10:1025 20:37
+tested 235, still above 368: 2, 5.4 s, nodes 1646467 walks 1886608
+results: 364:2 365:6 366:19 367:68 368:138 370:2
+depth of success, by tens: 0:30 10:196 20:7
+tested 2, still above 368: 0, 1.1 s, nodes 72157 walks 94380
+results: 366:1 368:1
+depth of success, by tens: 10:2
+DONE, left 0
+== top a10
+hard A states 27, listed B states from value 260, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 10 of 20
+second-part walks for unlisted states 187573185
+main loop 411 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 25278 21252 7865827 1467445 | 0
+target 368: hard A states 27 (12 after mirror), complete states carried back 58079523, not cleared by other walks of the same order 10233009, walks tried 14374387, LEFT 853207
+tested 853207, still above 368: 802, 57.7 s, nodes 17369223 walks 18286877
+results: 340:2 341:5 342:10 343:22 344:24 345:89 346:79 347:301 348:261 349:1073 350:688 351:2685 352:1689 353:6325 354:3438 355:12871 356:6256 357:24042 358:10749 359:39835 360:17238 361:61871 362:27502 363:89462 364:43137 365:130917 366:67752 367:194935 368:109147 369:409 370:335 371:44 372:14
+depth of success, by tens: 0:849179 10:3138 20:88
+tested 802, still above 368: 30, 30.1 s, nodes 10461807 walks 10772452
+results: 363:3 364:2 365:36 366:34 367:403 368:294 369:11 370:19
+depth of success, by tens: 0:107 10:583 20:80 30:2
+tested 30, still above 368: 0, 8.7 s, nodes 2160241 walks 2693139
+results: 366:1 367:11 368:18
+depth of success, by tens: 10:20 20:10
+DONE, left 0
+== top a11
+hard A states 27, listed B states from value 260, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 11 of 20
+second-part walks for unlisted states 207439504
+main loop 417 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 17131 14329 7363451 1341338 | 0
+target 368: hard A states 27 (10 after mirror), complete states carried back 47770923, not cleared by other walks of the same order 9456853, walks tried 13037252, LEFT 720604
+tested 720604, still above 368: 322, 35.0 s, nodes 9642287 walks 10059828
+results: 339:4 341:4 342:1 343:57 344:15 345:178 346:55 347:558 348:189 349:1452 350:531 351:3461 352:1408 353:7408 354:3068 355:14600 356:6110 357:26057 358:10517 359:41395 360:16940 361:59362 362:25300 363:78645 364:37302 365:104603 366:55524 367:143993 368:81545 369:177 370:131 371:1 372:13
+depth of success, by tens: 0:718669 10:1587 20:26
+tested 322, still above 368: 6, 10.9 s, nodes 3475337 walks 3825725
+results: 363:1 365:16 366:13 367:156 368:130 369:5 370:1
+depth of success, by tens: 0:63 10:226 20:27
+tested 6, still above 368: 0, 4.0 s, nodes 888811 walks 910690
+results: 367:5 368:1
+depth of success, by tens: 10:2 20:4
+DONE, left 0
+== top a12
+hard A states 27, listed B states from value 260, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 12 of 20
+second-part walks for unlisted states 139573854
+main loop 256 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 11629 10246 4734419 994004 | 0
+target 368: hard A states 27 (9 after mirror), complete states carried back 42616623, not cleared by other walks of the same order 6367030, walks tried 9265226, LEFT 616732
+tested 616732, still above 368: 363, 34.3 s, nodes 9968797 walks 10033291
+results: 340:2 341:5 342:8 343:24 344:21 345:81 346:50 347:301 348:193 349:876 350:484 351:2075 352:1288 353:5191 354:2729 355:10072 356:5076 357:18689 358:8322 359:31404 360:12291 361:48286 362:17855 363:70635 364:25059 365:107768 366:33608 367:169753 368:44223 369:285 370:45 371:29 372:4
+depth of success, by tens: 0:615341 10:998 20:30
+tested 363, still above 368: 51, 23.6 s, nodes 8769615 walks 8212124
+results: 365:30 366:5 367:233 368:44 369:51
+depth of success, by tens: 0:43 10:224 20:42 30:3
+tested 51, still above 368: 6, 31.8 s, nodes 12864485 walks 10716696
+results: 365:1 367:44 369:6
+depth of success, by tens: 10:28 20:12 30:3 40:2
+tested 6, still above 368: 0, 17.7 s, nodes 2936834 walks 3556589
+results: 367:6
+depth of success, by tens: 10:4 20:2
+DONE, left 0
+== top a13
+hard A states 27, listed B states from value 260, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 13 of 20
+second-part walks for unlisted states 214009815
+main loop 493 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 18383 16197 8012729 1350708 | 0
+target 368: hard A states 27 (14 after mirror), complete states carried back 65873405, not cleared by other walks of the same order 10239872, walks tried 14201502, LEFT 841855
+tested 841855, still above 368: 881, 64.0 s, nodes 19520714 walks 20397206
+results: 340:4 341:1 342:8 343:25 344:19 345:79 346:58 347:252 348:184 349:767 350:467 351:2262 352:1106 353:5511 354:2355 355:11637 356:4009 357:21684 358:6626 359:37300 360:10623 361:61594 362:17766 363:98530 364:28127 365:157609 366:44173 367:259716 368:68482 369:738 370:67 371:74 373:2
+depth of success, by tens: 0:838082 10:2824 20:68
+tested 881, still above 368: 51, 34.5 s, nodes 13142495 walks 12496133
+results: 361:1 363:8 365:96 366:10 367:658 368:57 369:51
+depth of success, by tens: 0:141 10:608 20:80 30:1
+tested 51, still above 368: 0, 13.4 s, nodes 4011824 walks 4442994
+results: 363:1 365:4 367:46
+depth of success, by tens: 0:1 10:43 20:4 30:3
+DONE, left 0
+== top a14
+hard A states 27, listed B states from value 260, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 14 of 20
+second-part walks for unlisted states 189715606
+main loop 380 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 19617 16188 7354140 1302201 | 0
+target 368: hard A states 27 (11 after mirror), complete states carried back 52925223, not cleared by other walks of the same order 9528031, walks tried 13425685, LEFT 835885
+tested 835885, still above 368: 1096, 70.8 s, nodes 22206549 walks 23062227
+results: 339:4 341:9 342:1 343:41 344:3 345:140 346:10 347:387 348:41 349:1175 350:164 351:2827 352:550 353:6378 354:1353 355:12362 356:2719 357:22735 358:5321 359:38731 360:9003 361:65199 362:13637 363:104137 364:19804 365:168713 366:30011 367:283163 368:46171 369:916 370:104 371:72 373:4
+depth of success, by tens: 0:831107 10:3619 20:63
+tested 1096, still above 368: 63, 47.8 s, nodes 17860446 walks 17902954
+results: 361:1 363:10 364:1 365:90 366:10 367:830 368:91 369:59 370:2 371:2
+depth of success, by tens: 0:130 10:789 20:114
+tested 63, still above 368: 1, 30.5 s, nodes 12779524 walks 10829286
+results: 365:5 367:55 368:2 369:1
+depth of success, by tens: 10:26 20:29 30:4 50:2 60:1
+tested 1, still above 368: 0, 12.9 s, nodes 918188 walks 1016443
+results: 367:1
+depth of success, by tens: 20:1
+DONE, left 0
+== top a15
+hard A states 28, listed B states from value 260, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 15 of 20
+second-part walks for unlisted states 227124820
+main loop 368 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 17863 15511 9052189 1633175 | 0
+target 368: hard A states 28 (13 after mirror), complete states carried back 61976464, not cleared by other walks of the same order 11735522, walks tried 16501308, LEFT 1016784
+tested 1016784, still above 368: 1115, 77.6 s, nodes 24130377 walks 25436713
+results: 338:1 339:1 340:1 341:2 342:12 343:17 344:23 345:98 346:75 347:319 348:239 349:1052 350:595 351:2788 352:1608 353:6518 354:3201 355:13725 356:5825 357:26397 358:8793 359:47220 360:12442 361:80171 362:16659 363:130014 364:20944 365:213574 366:26990 367:361294 368:35071 369:999 370:52 371:63 372:1
+depth of success, by tens: 0:1011842 10:3720 20:107
+tested 1115, still above 368: 80, 50.7 s, nodes 18595301 walks 18220552
+results: 363:4 365:90 366:5 367:888 368:48 369:80
+depth of success, by tens: 0:127 10:804 20:98 30:6
+tested 80, still above 368: 0, 32.1 s, nodes 10795293 walks 10674071
+results: 365:4 367:76
+depth of success, by tens: 10:47 20:26 30:3 40:3 50:1
+DONE, left 0
+== top a16
+hard A states 28, listed B states from value 260, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 16 of 20
+second-part walks for unlisted states 259018194
+main loop 448 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 25195 21989 8960483 2016309 | 0
+target 368: hard A states 28 (15 after mirror), complete states carried back 77921111, not cleared by other walks of the same order 12326554, walks tried 18366954, LEFT 1302578
+tested 1302578, still above 368: 1449, 100.7 s, nodes 30530234 walks 32260748
+results: 338:4 340:8 341:11 342:18 343:29 344:52 345:105 346:152 347:415 348:398 349:1314 350:988 351:3532 352:2125 353:8513 354:3658 355:18849 356:5733 357:36443 358:7994 359:64676 360:11015 361:108371 362:15590 363:169607 364:23286 365:270730 366:37638 367:446120 368:63755 369:1169 370:175 371:98 372:6 373:1
+depth of success, by tens: 0:1296181 10:4860 20:88
+tested 1449, still above 368: 78, 68.6 s, nodes 24017584 walks 24432973
+results: 362:1 363:7 365:93 366:17 367:1108 368:145 369:60 370:18
+depth of success, by tens: 0:168 10:1018 20:178 30:7
+tested 78, still above 368: 0, 23.6 s, nodes 6780690 walks 8009373
+results: 365:7 367:53 368:18
+depth of success, by tens: 0:2 10:53 20:22 30:1
+DONE, left 0
+== top a17
+hard A states 28, listed B states from value 260, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 17 of 20
+second-part walks for unlisted states 287118268
+main loop 479 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 16942 15544 11804434 1969629 | 0
+target 368: hard A states 28 (16 after mirror), complete states carried back 79661248, not cleared by other walks of the same order 15014759, walks tried 20689534, LEFT 1208210
+tested 1208210, still above 368: 1053, 82.4 s, nodes 24605049 walks 25526041
+results: 337:1 341:2 343:28 344:6 345:69 346:22 347:258 348:109 349:834 350:335 351:2411 352:941 353:6285 354:2218 355:14501 356:4030 357:29949 358:6651 359:56067 360:10174 361:100264 362:14831 363:165201 364:21391 365:263625 366:32489 367:424362 368:50103 369:891 370:113 371:46 372:3
+depth of success, by tens: 0:1204379 10:2721 20:57
+tested 1053, still above 368: 22, 43.6 s, nodes 15287424 walks 15999778
+results: 361:2 363:3 365:76 366:8 367:836 368:106 369:20 370:2
+depth of success, by tens: 0:189 10:719 20:120 30:3
+tested 22, still above 368: 0, 7.4 s, nodes 1858321 walks 2015133
+results: 365:3 367:17 368:2
+depth of success, by tens: 10:15 20:7
+DONE, left 0
+== top a18
+hard A states 28, listed B states from value 260, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 18 of 20
+second-part walks for unlisted states 263619212
+main loop 536 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 26689 23089 8155609 2172308 | 0
+target 368: hard A states 28 (15 after mirror), complete states carried back 83557158, not cleared by other walks of the same order 11900543, walks tried 18764040, LEFT 1522848
+tested 1522848, still above 368: 1504, 117.0 s, nodes 33959870 walks 36727759
+results: 339:1 341:12 342:2 343:50 344:3 345:219 346:5 347:652 348:42 349:2071 350:112 351:5564 352:253 353:13073 354:582 355:26713 356:1330 357:48303 358:3076 359:81048 360:7388 361:126765 362:16716 363:192318 364:34077 365:294731 366:68939 367:466548 368:130751 369:1223 370:184 371:86 372:11
+depth of success, by tens: 0:1515350 10:5865 20:129
+tested 1504, still above 368: 104, 84.1 s, nodes 29595811 walks 30135967
+results: 361:1 363:11 365:107 366:10 367:1088 368:183 369:98 370:2 371:4
+depth of success, by tens: 0:162 10:1011 20:220 30:7
+tested 104, still above 368: 9, 63.9 s, nodes 28015722 walks 23312674
+results: 363:1 365:2 367:90 368:2 369:9
+depth of success, by tens: 10:48 20:22 30:22 40:1 50:1 60:1
+tested 9, still above 368: 0, 32.1 s, nodes 6485992 walks 7708474
+results: 365:1 367:8
+depth of success, by tens: 10:3 20:4 30:2
+DONE, left 0
+== top a19
+hard A states 28, listed B states from value 260, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 19 of 20
+second-part walks for unlisted states 233619582
+main loop 468 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 21288 18095 7442069 1580328 | 0
+target 368: hard A states 28 (12 after mirror), complete states carried back 61558766, not cleared by other walks of the same order 10120120, walks tried 14972329, LEFT 1058340
+tested 1058340, still above 368: 873, 78.9 s, nodes 22907119 walks 25367656
+results: 341:8 343:34 345:144 346:3 347:441 348:10 349:1353 350:20 351:3510 352:55 353:7862 354:197 355:16260 356:632 357:30175 358:1788 359:53028 360:4820 361:87370 362:10516 363:138329 364:21650 365:218185 366:41901 367:342843 368:76333 369:661 370:181 371:29 372:2
+depth of success, by tens: 0:1053308 10:4052 20:107
+tested 873, still above 368: 37, 35.7 s, nodes 11916513 walks 12628918
+results: 361:1 363:7 364:1 365:58 366:12 367:599 368:158 369:24 370:12 371:1
+depth of success, by tens: 0:108 10:647 20:81
+tested 37, still above 368: 1, 18.5 s, nodes 4335037 walks 4694048
+results: 365:1 367:23 368:12 369:1
+depth of success, by tens: 10:25 20:10 30:1
+tested 1, still above 368: 0, 0.5 s, nodes 11395 walks 29101
+results: 367:1
+depth of success, by tens: 10:1
+DONE, left 0
+== top b0
+hard A states 801, listed B states from value 264, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 0 of 20
+second-part walks for unlisted states 96824956
+main loop 361 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 8844 8479 12471573 3766393 | 0
+target 368: hard A states 801 (405 after mirror), complete states carried back 541453189, not cleared by other walks of the same order 18951352, walks tried 30849059, LEFT 2696063
+tested 2696063, still above 368: 876, 182.5 s, nodes 44586487 walks 58375205
+results: 339:3 340:2 341:11 342:5 343:55 344:19 345:245 346:105 347:959 348:430 349:2957 350:1277 351:7633 352:3492 353:17740 354:7738 355:36372 356:15782 357:66425 358:28901 359:112119 360:47806 361:178626 362:74250 363:276715 364:112939 365:450288 366:180891 367:773756 368:297646 369:657 370:203 371:16
+depth of success, by tens: 0:2688358 10:6754 20:75
+tested 876, still above 368: 10, 30.6 s, nodes 7374745 walks 10661268
+results: 361:1 363:10 365:71 366:18 367:581 368:185 369:10
+depth of success, by tens: 0:154 10:684 20:26 30:2
+tested 10, still above 368: 0, 6.3 s, nodes 1236978 walks 1760966
+results: 367:10
+depth of success, by tens: 10:6 20:4
+DONE, left 0
+== top b1
+hard A states 801, listed B states from value 264, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 1 of 20
+second-part walks for unlisted states 101633358
+main loop 367 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 9671 8970 12440880 3705015 | 0
+target 368: hard A states 801 (396 after mirror), complete states carried back 525406240, not cleared by other walks of the same order 18952653, walks tried 31068271, LEFT 2788117
+tested 2788117, still above 368: 1417, 211.3 s, nodes 52821785 walks 66390190
+results: 339:1 340:2 341:17 342:2 343:85 344:19 345:379 346:61 347:1205 348:300 349:3523 350:901 351:8995 352:2364 353:19287 354:5297 355:37116 356:11044 357:67866 358:20849 359:115095 360:38562 361:183626 362:68779 363:286075 364:115142 365:468755 366:196117 367:797414 368:337822 369:1110 370:272 371:23 372:12
+depth of success, by tens: 0:2778168 10:8381 20:151
+tested 1417, still above 368: 20, 58.1 s, nodes 15759746 walks 20246415
+results: 361:1 363:14 364:6 365:124 366:25 367:982 368:245 369:12 370:8
+depth of success, by tens: 0:260 10:1013 20:123 30:1
+tested 20, still above 368: 0, 5.4 s, nodes 1020736 walks 1597023
+results: 365:2 366:1 367:10 368:7
+depth of success, by tens: 0:1 10:17 20:2
+DONE, left 0
+== top b2
+hard A states 801, listed B states from value 264, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 2 of 20
+second-part walks for unlisted states 83494943
+main loop 318 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 8188 7735 12018273 3497190 | 0
+target 368: hard A states 801 (398 after mirror), complete states carried back 532903782, not cleared by other walks of the same order 18121683, walks tried 29429345, LEFT 2590297
+tested 2590297, still above 368: 1119, 203.0 s, nodes 48407585 walks 64016680
+results: 339:2 340:1 341:8 342:1 343:62 344:12 345:215 346:109 347:824 348:389 349:2613 350:1130 351:6944 352:2784 353:15737 354:6196 355:31927 356:12593 357:58582 358:22909 359:98819 360:39833 361:158690 362:66863 363:255010 364:109686 365:429045 366:186724 367:755125 368:326345 369:732 370:362 371:20 372:5
+depth of success, by tens: 0:2581319 10:7731 20:128
+tested 1119, still above 368: 5, 42.8 s, nodes 11261496 walks 15230273
+results: 361:1 363:6 364:7 365:70 366:21 367:674 368:335 369:1 370:4
+depth of success, by tens: 0:200 10:828 20:86
+tested 5, still above 368: 0, 1.8 s, nodes 327662 walks 487172
+results: 366:1 367:1 368:3
+depth of success, by tens: 10:5
+DONE, left 0
+== top b3
+hard A states 801, listed B states from value 264, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 3 of 20
+second-part walks for unlisted states 92600182
+main loop 339 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 8005 7790 11985546 3417244 | 0
+target 368: hard A states 801 (391 after mirror), complete states carried back 521792722, not cleared by other walks of the same order 17899966, walks tried 28800733, LEFT 2481381
+tested 2481381, still above 368: 944, 186.8 s, nodes 44284524 walks 58455074
+results: 339:1 340:1 341:13 342:4 343:51 344:20 345:253 346:88 347:940 348:311 349:2774 350:1007 351:6968 352:2626 353:15662 354:6223 355:30818 356:12744 357:57184 358:23934 359:97459 360:40824 361:157306 362:67467 363:247777 364:107149 365:414695 366:173589 367:728028 368:284521 369:748 370:183 371:11 372:2
+depth of success, by tens: 0:2474026 10:6308 20:103
+tested 944, still above 368: 7, 34.9 s, nodes 8175155 walks 11994247
+results: 361:1 363:6 364:1 365:84 366:13 367:663 368:169 369:5 370:2
+depth of success, by tens: 0:168 10:727 20:41 30:1
+tested 7, still above 368: 0, 3.0 s, nodes 427359 walks 667009
+results: 366:1 367:5 368:1
+depth of success, by tens: 10:5 20:2
+DONE, left 0
+== top b4
+hard A states 801, listed B states from value 264, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 4 of 20
+second-part walks for unlisted states 101622402
+main loop 368 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 9975 9560 13548878 3819469 | 0
+target 368: hard A states 801 (402 after mirror), complete states carried back 532066710, not cleared by other walks of the same order 20297729, walks tried 32895369, LEFT 2909847
+tested 2909847, still above 368: 1221, 199.5 s, nodes 49549064 walks 63022315
+results: 335:1 339:2 340:1 341:17 342:3 343:72 344:32 345:294 346:112 347:1055 348:380 349:3473 350:1123 351:9625 352:2911 353:21448 354:6573 355:42531 356:13594 357:76190 358:26565 359:125064 360:47025 361:196741 362:78707 363:298606 364:124879 365:481306 366:203616 367:812177 368:334503 369:929 370:266 371:10 372:16
+depth of success, by tens: 0:2901301 10:7219 20:106
+tested 1221, still above 368: 10, 46.5 s, nodes 11897375 walks 16586596
+results: 361:2 363:8 364:2 365:85 366:29 367:836 368:249 369:8 370:2
+depth of success, by tens: 0:239 10:884 20:88
+tested 10, still above 368: 0, 4.1 s, nodes 636746 walks 1018776
+results: 365:2 367:6 368:2
+depth of success, by tens: 0:1 10:8 20:1
+DONE, left 0
+== top b5
+hard A states 801, listed B states from value 264, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 5 of 20
+second-part walks for unlisted states 103235331
+main loop 373 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 8905 8562 13106239 3854676 | 0
+target 368: hard A states 801 (401 after mirror), complete states carried back 538192367, not cleared by other walks of the same order 19915821, walks tried 32626310, LEFT 2937439
+tested 2937439, still above 368: 1386, 222.0 s, nodes 54897898 walks 69942409
+results: 337:1 339:1 341:17 342:2 343:57 344:21 345:286 346:69 347:956 348:308 349:3036 350:945 351:8298 352:2484 353:19471 354:6000 355:39489 356:13312 357:72739 358:26636 359:121507 360:48618 361:192695 362:82039 363:297967 364:130276 365:480564 366:213227 367:816461 368:358571 369:1135 370:199 371:51 372:1
+depth of success, by tens: 0:2926285 10:9563 20:205
+tested 1386, still above 368: 58, 67.2 s, nodes 17975298 walks 23803689
+results: 361:2 363:5 365:88 366:17 367:1036 368:180 369:55 370:3
+depth of success, by tens: 0:194 10:1044 20:89 30:1
+tested 58, still above 368: 0, 24.7 s, nodes 5594752 walks 8096704
+results: 365:3 367:52 368:3
+depth of success, by tens: 10:38 20:18 30:2
+DONE, left 0
+== top b6
+hard A states 801, listed B states from value 264, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 6 of 20
+second-part walks for unlisted states 87884356
+main loop 320 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 8635 8384 11934516 3474676 | 0
+target 368: hard A states 801 (402 after mirror), complete states carried back 529655630, not cleared by other walks of the same order 17984365, walks tried 29175925, LEFT 2558154
+tested 2558154, still above 368: 1145, 191.4 s, nodes 46621491 walks 60182690
+results: 339:2 341:3 342:4 343:32 344:15 345:175 346:79 347:792 348:300 349:2603 350:919 351:6973 352:2460 353:15965 354:5559 355:33856 356:11440 357:62107 358:22502 359:106088 360:40494 361:168989 362:65740 363:264110 364:103875 365:437204 366:170106 367:752338 368:282279 369:959 370:147 371:39
+depth of success, by tens: 0:2549148 10:7730 20:131
+tested 1145, still above 368: 29, 51.7 s, nodes 13237702 walks 18175552
+results: 361:1 363:4 364:1 365:92 366:6 367:872 368:140 369:29
+depth of success, by tens: 0:158 10:888 20:68 30:2
+tested 29, still above 368: 1, 14.0 s, nodes 3408487 walks 4523852
+results: 365:2 367:26 369:1
+depth of success, by tens: 10:18 20:10
+tested 1, still above 368: 0, 0.4 s, nodes 8333 walks 16171
+results: 367:1
+depth of success, by tens: 10:1
+DONE, left 0
+== top b7
+hard A states 801, listed B states from value 264, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 7 of 20
+second-part walks for unlisted states 89532560
+main loop 352 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 8723 8157 11619858 3598081 | 0
+target 368: hard A states 801 (397 after mirror), complete states carried back 528432589, not cleared by other walks of the same order 18061756, walks tried 30182565, LEFT 2826937
+tested 2826937, still above 368: 859, 204.9 s, nodes 45871897 walks 59877574
+results: 339:1 340:1 341:19 342:16 343:46 344:39 345:267 346:98 347:971 348:397 349:3098 350:1268 351:8819 352:3170 353:20369 354:7324 355:41040 356:14807 357:74636 358:26920 359:124245 360:46980 361:193301 362:77403 363:292824 364:120907 365:464707 366:196466 367:780170 368:325769 369:752 370:92 371:15
+depth of success, by tens: 0:2819338 10:6650 20:90
+tested 859, still above 368: 4, 39.8 s, nodes 9058576 walks 13165818
+results: 363:4 364:1 365:86 366:14 367:673 368:77 369:4
+depth of success, by tens: 0:136 10:666 20:53
+tested 4, still above 368: 0, 1.3 s, nodes 129533 walks 235190
+results: 365:1 367:3
+depth of success, by tens: 10:4
+DONE, left 0
+== top b8
+hard A states 801, listed B states from value 264, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 8 of 20
+second-part walks for unlisted states 92363302
+main loop 353 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 9193 8888 12430240 3709118 | 0
+target 368: hard A states 801 (389 after mirror), complete states carried back 514302055, not cleared by other walks of the same order 18922119, walks tried 30970327, LEFT 2764680
+tested 2764680, still above 368: 976, 202.1 s, nodes 47755685 walks 60797605
+results: 339:2 342:5 343:35 344:13 345:164 346:61 347:638 348:256 349:2205 350:874 351:6362 352:2452 353:15902 354:5857 355:34892 356:12565 357:67862 358:24160 359:117221 360:43523 361:187124 362:73971 363:285517 364:121416 365:454110 366:201706 367:763908 368:340903 369:679 370:273 371:14 372:10
+depth of success, by tens: 0:2756771 10:6790 20:143
+tested 976, still above 368: 13, 39.0 s, nodes 10336627 walks 13335599
+results: 361:1 363:7 364:2 365:57 366:25 367:619 368:252 369:9 370:4
+depth of success, by tens: 0:205 10:697 20:61
+tested 13, still above 368: 0, 1.5 s, nodes 229858 walks 443596
+results: 366:1 367:9 368:3
+depth of success, by tens: 0:1 10:12
+DONE, left 0
+== top b9
+hard A states 801, listed B states from value 264, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 9 of 20
+second-part walks for unlisted states 101159784
+main loop 383 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 10076 9761 14089879 4033299 | 0
+target 368: hard A states 801 (398 after mirror), complete states carried back 531619529, not cleared by other walks of the same order 21196995, walks tried 34441669, LEFT 3053980
+tested 3053980, still above 368: 1000, 188.8 s, nodes 47160737 walks 57650768
+results: 339:1 340:2 341:7 342:5 343:58 344:16 345:275 346:143 347:1062 348:550 349:3471 350:1621 351:9979 352:4284 353:23024 354:9859 355:47761 356:19479 357:86599 358:36201 359:142314 360:60603 361:216774 362:94120 363:314606 364:143895 365:476589 366:226983 367:766901 368:365798 369:746 370:238 371:16
+depth of success, by tens: 0:3046719 10:6159 20:102
+tested 1000, still above 368: 15, 32.7 s, nodes 8851304 walks 11805041
+results: 361:1 363:10 364:3 365:89 366:19 367:647 368:216 369:15
+depth of success, by tens: 0:192 10:762 20:31
+tested 15, still above 368: 0, 4.6 s, nodes 537726 walks 920738
+results: 365:1 367:14
+depth of success, by tens: 10:14 20:1
+DONE, left 0
+== top b10
+hard A states 801, listed B states from value 264, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 10 of 20
+second-part walks for unlisted states 106008629
+main loop 389 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 10363 9500 13900051 4086985 | 0
+target 368: hard A states 801 (411 after mirror), complete states carried back 547017475, not cleared by other walks of the same order 21113421, walks tried 34569198, LEFT 3106522
+tested 3106522, still above 368: 879, 203.8 s, nodes 47629605 walks 59640586
+results: 339:1 340:1 341:26 342:7 343:112 344:44 345:413 346:138 347:1587 348:554 349:4449 350:1558 351:10734 352:4490 353:22656 354:10354 355:44083 356:21185 357:77595 358:39479 359:126763 360:66867 361:197077 362:103778 363:298409 364:155654 365:480123 366:242606 367:801353 368:393547 369:644 370:218 371:17
+depth of success, by tens: 0:3098413 10:7103 20:127
+tested 879, still above 368: 5, 29.9 s, nodes 6884039 walks 8968242
+results: 363:4 364:1 365:75 366:17 367:577 368:200 369:5
+depth of success, by tens: 0:207 10:635 20:30 30:2
+tested 5, still above 368: 0, 2.7 s, nodes 479406 walks 577648
+results: 367:5
+depth of success, by tens: 10:4 20:1
+DONE, left 0
+== top b11
+hard A states 801, listed B states from value 264, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 11 of 20
+second-part walks for unlisted states 114449424
+main loop 410 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 9617 9101 14573088 4221149 | 0
+target 368: hard A states 801 (413 after mirror), complete states carried back 563735162, not cleared by other walks of the same order 21811032, walks tried 35072949, LEFT 2998077
+tested 2998077, still above 368: 961, 210.0 s, nodes 51579942 walks 64490177
+results: 339:2 341:11 342:1 343:30 344:20 345:148 346:90 347:779 348:407 349:2537 350:1383 351:6689 352:3693 353:15516 354:8827 355:33212 356:18997 357:63189 358:35763 359:110310 360:59911 361:183468 362:92045 363:295715 364:139221 365:495109 366:219511 367:857889 368:352643 369:705 370:238 371:18
+depth of success, by tens: 0:2989767 10:7229 20:120
+tested 961, still above 368: 18, 33.0 s, nodes 9083278 walks 11458443
+results: 359:1 361:1 363:6 364:1 365:76 366:29 367:622 368:207 369:17 370:1
+depth of success, by tens: 0:222 10:684 20:37
+tested 18, still above 368: 0, 6.3 s, nodes 1612232 walks 1833042
+results: 365:1 367:16 368:1
+depth of success, by tens: 10:14 20:3 30:1
+DONE, left 0
+== top b12
+hard A states 801, listed B states from value 264, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 12 of 20
+second-part walks for unlisted states 96806189
+main loop 376 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 10178 9554 13466902 3949536 | 0
+target 368: hard A states 801 (405 after mirror), complete states carried back 552867834, not cleared by other walks of the same order 20326572, walks tried 32996332, LEFT 2890402
+tested 2890402, still above 368: 777, 187.5 s, nodes 44821106 walks 56687025
+results: 339:1 341:18 342:7 343:60 344:37 345:290 346:99 347:1019 348:464 349:2989 350:1480 351:8098 352:3860 353:18205 354:8986 355:36595 356:18611 357:69031 358:34896 359:117348 360:59729 361:185413 362:93119 363:284439 364:139716 365:458569 366:218193 367:771652 368:356701 369:538 370:214 371:23 372:2
+depth of success, by tens: 0:2884089 10:5472 20:64
+tested 777, still above 368: 40, 34.2 s, nodes 10077954 walks 11807399
+results: 363:5 365:55 366:12 367:470 368:195 369:31 370:9
+depth of success, by tens: 0:170 10:526 20:37 30:4
+tested 40, still above 368: 0, 17.8 s, nodes 4806427 walks 5312742
+results: 366:1 367:31 368:8
+depth of success, by tens: 10:29 20:7 30:3 40:1
+DONE, left 0
+== top b13
+hard A states 801, listed B states from value 264, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 13 of 20
+second-part walks for unlisted states 113579723
+main loop 399 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 11257 10684 13411548 3789812 | 0
+target 368: hard A states 801 (408 after mirror), complete states carried back 552913205, not cleared by other walks of the same order 20105367, walks tried 32595943, LEFT 2882066
+tested 2882066, still above 368: 863, 189.5 s, nodes 47683793 walks 58961715
+results: 341:4 342:4 343:37 344:25 345:218 346:102 347:849 348:432 349:2763 350:1380 351:7438 352:3636 353:16923 354:8796 355:34756 356:18395 357:65173 358:34351 359:112817 360:57538 361:181569 362:90602 363:281880 364:139445 365:457956 366:224088 367:778094 368:361932 369:640 370:199 371:13 372:11
+depth of success, by tens: 0:2874634 10:6465 20:104
+tested 863, still above 368: 9, 32.4 s, nodes 8882953 walks 11282574
+results: 363:7 364:2 365:62 366:20 367:579 368:184 369:5 370:4
+depth of success, by tens: 0:214 10:588 20:52
+tested 9, still above 368: 0, 3.4 s, nodes 612532 walks 905336
+results: 365:1 367:4 368:4
+depth of success, by tens: 10:9
+DONE, left 0
+== top b14
+hard A states 801, listed B states from value 264, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 14 of 20
+second-part walks for unlisted states 114582587
+main loop 428 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 11010 10342 13282165 3909201 | 0
+target 368: hard A states 801 (402 after mirror), complete states carried back 543410561, not cleared by other walks of the same order 20130320, walks tried 32845373, LEFT 2917602
+tested 2917602, still above 368: 812, 176.9 s, nodes 43364936 walks 53155163
+results: 339:2 340:2 341:13 342:2 343:57 344:28 345:241 346:110 347:1012 348:365 349:3398 350:1264 351:9126 352:3366 353:20596 354:8219 355:41418 356:17871 357:75255 358:33895 359:124146 360:58088 361:194006 362:91389 363:292336 364:139501 365:463570 366:217342 367:773866 368:346306 369:540 370:262 371:3 372:7
+depth of success, by tens: 0:2910981 10:5730 20:79
+tested 812, still above 368: 7, 23.7 s, nodes 6145629 walks 8206093
+results: 363:5 364:5 365:47 366:29 367:487 368:232 369:4 370:3
+depth of success, by tens: 0:168 10:616 20:21
+tested 7, still above 368: 0, 1.9 s, nodes 277201 walks 436634
+results: 367:4 368:3
+depth of success, by tens: 10:7
+DONE, left 0
+== top b15
+hard A states 800, listed B states from value 264, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 15 of 20
+second-part walks for unlisted states 105136967
+main loop 385 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 10658 10026 13020028 3664549 | 0
+target 368: hard A states 800 (403 after mirror), complete states carried back 541796977, not cleared by other walks of the same order 19446937, walks tried 31387908, LEFT 2741676
+tested 2741676, still above 368: 745, 173.7 s, nodes 41997312 walks 52569922
+results: 341:8 343:43 344:12 345:247 346:45 347:846 348:254 349:2800 350:920 351:7510 352:2666 353:17297 354:6723 355:35161 356:14485 357:66101 358:27855 359:111464 360:48262 361:179269 362:77790 363:277739 364:123316 365:446448 366:205441 367:746601 368:341628 369:511 370:210 371:21 372:3
+depth of success, by tens: 0:2735888 10:4971 20:72
+tested 745, still above 368: 22, 25.0 s, nodes 7414338 walks 8849493
+results: 363:6 364:4 365:57 366:31 367:448 368:177 369:19 370:1 371:2
+depth of success, by tens: 0:195 10:491 20:35 30:2
+tested 22, still above 368: 0, 17.5 s, nodes 4032393 walks 4637412
+results: 367:21 368:1
+depth of success, by tens: 10:7 20:13 30:1 40:1
+DONE, left 0
+== top b16
+hard A states 800, listed B states from value 264, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 16 of 20
+second-part walks for unlisted states 92821097
+main loop 357 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 8596 7867 12365220 3719055 | 0
+target 368: hard A states 800 (398 after mirror), complete states carried back 533018947, not cleared by other walks of the same order 18965669, walks tried 31320310, LEFT 2864931
+tested 2864931, still above 368: 1128, 204.7 s, nodes 48544578 walks 63277338
+results: 339:1 340:1 341:8 342:2 343:60 344:13 345:300 346:66 347:1090 348:188 349:3375 350:781 351:9009 352:2298 353:20233 354:5886 355:41381 356:13035 357:74757 358:25633 359:124379 360:46691 361:192422 362:79646 363:288048 364:129118 365:456398 366:214304 367:772396 368:362284 369:639 370:460 371:1 372:28
+depth of success, by tens: 0:2855159 10:8522 20:122
+tested 1128, still above 368: 19, 39.5 s, nodes 9543259 walks 13689212
+results: 361:2 363:9 364:1 365:58 366:26 367:568 368:445 369:3 370:16
+depth of success, by tens: 0:163 10:894 20:51 30:1
+tested 19, still above 368: 0, 7.8 s, nodes 1642081 walks 2309493
+results: 367:3 368:16
+depth of success, by tens: 10:12 20:7
+DONE, left 0
+== top b17
+hard A states 800, listed B states from value 264, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 17 of 20
+second-part walks for unlisted states 99087313
+main loop 379 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 9937 9417 13111593 3790549 | 0
+target 368: hard A states 800 (403 after mirror), complete states carried back 538889829, not cleared by other walks of the same order 19704743, walks tried 31893158, LEFT 2783247
+tested 2783247, still above 368: 762, 188.3 s, nodes 43696108 walks 56968090
+results: 339:2 340:3 341:24 342:3 343:103 344:18 345:357 346:64 347:1058 348:250 349:3085 350:773 351:8076 352:2310 353:18149 354:5408 355:37447 356:12464 357:69262 358:24032 359:118350 360:42765 361:189934 362:71557 363:290250 364:114839 365:470708 366:188947 367:798763 368:313484 369:561 370:199 371:2
+depth of success, by tens: 0:2775881 10:6535 20:69
+tested 762, still above 368: 0, 21.4 s, nodes 4468765 walks 6996965
+results: 361:4 363:13 364:2 365:62 366:21 367:484 368:176
+depth of success, by tens: 0:198 10:549 20:15
+DONE, left 0
+== top b18
+hard A states 801, listed B states from value 264, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 18 of 20
+second-part walks for unlisted states 94932553
+main loop 379 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 9220 8974 11781946 3581643 | 0
+target 368: hard A states 801 (406 after mirror), complete states carried back 543483714, not cleared by other walks of the same order 18196576, walks tried 30267960, LEFT 2814793
+tested 2814793, still above 368: 826, 181.8 s, nodes 40944839 walks 54098769
+results: 339:2 340:1 341:13 342:1 343:53 344:22 345:224 346:73 347:1028 348:316 349:2834 350:974 351:7883 352:2876 353:19231 354:6884 355:40254 356:14655 357:74790 358:27452 359:127250 360:46388 361:198854 362:74343 363:300834 364:114097 365:476365 366:182679 367:794403 368:299188 369:486 370:331 371:4 372:5
+depth of success, by tens: 0:2807748 10:6158 20:61
+tested 826, still above 368: 11, 29.7 s, nodes 6962007 walks 10117883
+results: 363:2 364:2 365:47 366:35 367:436 368:293 369:5 370:6
+depth of success, by tens: 0:173 10:598 20:44
+tested 11, still above 368: 0, 3.7 s, nodes 547687 walks 948083
+results: 365:1 367:4 368:6
+depth of success, by tens: 10:8 20:3
+DONE, left 0
+== top b19
+hard A states 801, listed B states from value 264, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 19 of 20
+second-part walks for unlisted states 79516122
+main loop 340 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 9302 8945 11594463 3416034 | 0
+target 368: hard A states 801 (405 after mirror), complete states carried back 539128741, not cleared by other walks of the same order 17576361, walks tried 28680685, LEFT 2547617
+tested 2547617, still above 368: 580, 188.8 s, nodes 37694519 walks 48332465
+results: 339:2 341:14 342:9 343:55 344:30 345:257 346:96 347:934 348:398 349:2881 350:1451 351:7821 352:3723 353:17652 354:8545 355:35830 356:16645 357:63403 358:29693 359:105064 360:48072 361:164207 362:75377 363:250491 364:115589 365:408688 366:187532 367:692536 368:310042 369:369 370:202 371:9
+depth of success, by tens: 0:2541828 10:5147 20:62
+tested 580, still above 368: 0, 23.5 s, nodes 4314222 walks 6129940
+results: 363:4 365:45 366:24 367:329 368:178
+depth of success, by tens: 0:138 10:428 20:14
+DONE, left 0

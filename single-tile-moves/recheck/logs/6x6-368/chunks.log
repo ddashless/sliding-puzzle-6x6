@@ -1,0 +1,160 @@
+== chunk 0
+hard A states 164838, listed B states from value 266, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 0 of 20
+main loop 543 s
+cleared by beam search of width 200, 2000, 20000: 546332 81 0
+cleared by order (plain, mirrored; first is A then B), last = repeats: 1887 1675 31240806 5833323 2627823 552443 | 0
+target 368: hard A states 164838 (82412 after mirror), complete states carried back 1445273720, not cleared by other walks of the same order 40804370, walks tried 56298656, LEFT 0
+== chunk 1
+hard A states 164838, listed B states from value 266, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 1 of 20
+main loop 530 s
+cleared by beam search of width 200, 2000, 20000: 548703 130 3
+cleared by order (plain, mirrored; first is A then B), last = repeats: 2095 2015 31310352 5745674 2605150 555248 | 0
+target 368: hard A states 164838 (82398 after mirror), complete states carried back 1446603624, not cleared by other walks of the same order 40769370, walks tried 56153723, LEFT 0
+== chunk 2
+hard A states 164838, listed B states from value 266, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 2 of 20
+main loop 557 s
+cleared by beam search of width 200, 2000, 20000: 555039 110 2
+cleared by order (plain, mirrored; first is A then B), last = repeats: 1933 1816 30859100 5698753 2598454 553578 | 0
+target 368: hard A states 164838 (82369 after mirror), complete states carried back 1446544400, not cleared by other walks of the same order 40268785, walks tried 55617747, LEFT 0
+== chunk 3
+hard A states 164838, listed B states from value 266, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 3 of 20
+main loop 567 s
+cleared by beam search of width 200, 2000, 20000: 580453 73 0
+cleared by order (plain, mirrored; first is A then B), last = repeats: 2058 1999 32764071 5900895 2586217 573534 | 0
+target 368: hard A states 164838 (82431 after mirror), complete states carried back 1450294133, not cleared by other walks of the same order 42409300, walks tried 58124088, LEFT 0
+== chunk 4
+hard A states 164838, listed B states from value 266, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 4 of 20
+main loop 544 s
+cleared by beam search of width 200, 2000, 20000: 538071 106 0
+cleared by order (plain, mirrored; first is A then B), last = repeats: 2292 2267 30710061 5640574 2583181 556218 | 0
+target 368: hard A states 164838 (82445 after mirror), complete states carried back 1441859876, not cleared by other walks of the same order 40032770, walks tried 55219748, LEFT 0
+== chunk 5
+hard A states 164838, listed B states from value 266, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 5 of 20
+main loop 502 s
+cleared by beam search of width 200, 2000, 20000: 528473 77 1
+cleared by order (plain, mirrored; first is A then B), last = repeats: 2292 2218 30983433 5723255 2624064 546213 | 0
+target 368: hard A states 164838 (82499 after mirror), complete states carried back 1436433350, not cleared by other walks of the same order 40410026, walks tried 55683061, LEFT 0
+== chunk 6
+hard A states 164838, listed B states from value 266, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 6 of 20
+main loop 512 s
+cleared by beam search of width 200, 2000, 20000: 516303 103 0
+cleared by order (plain, mirrored; first is A then B), last = repeats: 1856 1700 29610543 5391262 2394540 531710 | 0
+target 368: hard A states 164838 (82537 after mirror), complete states carried back 1444560533, not cleared by other walks of the same order 38448017, walks tried 52821443, LEFT 0
+== chunk 7
+hard A states 164838, listed B states from value 266, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 7 of 20
+main loop 550 s
+cleared by beam search of width 200, 2000, 20000: 526838 71 0
+cleared by order (plain, mirrored; first is A then B), last = repeats: 1818 1722 30074940 5630368 2587753 542461 | 0
+target 368: hard A states 164838 (82569 after mirror), complete states carried back 1441467539, not cleared by other walks of the same order 39365971, walks tried 54449655, LEFT 0
+== chunk 8
+hard A states 164838, listed B states from value 266, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 8 of 20
+main loop 477 s
+cleared by beam search of width 200, 2000, 20000: 527432 63 0
+cleared by order (plain, mirrored; first is A then B), last = repeats: 1655 1591 29987349 5580941 2525674 537906 | 0
+target 368: hard A states 164838 (82519 after mirror), complete states carried back 1443730394, not cleared by other walks of the same order 39162611, walks tried 54060668, LEFT 0
+== chunk 9
+hard A states 164838, listed B states from value 266, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 9 of 20
+main loop 519 s
+cleared by beam search of width 200, 2000, 20000: 516360 143 1
+cleared by order (plain, mirrored; first is A then B), last = repeats: 1896 1740 29373952 5668376 2506121 524166 | 0
+target 368: hard A states 164838 (82500 after mirror), complete states carried back 1441834209, not cleared by other walks of the same order 38592755, walks tried 53444675, LEFT 0
+== chunk 10
+hard A states 164838, listed B states from value 266, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 10 of 20
+main loop 599 s
+cleared by beam search of width 200, 2000, 20000: 569936 136 8
+cleared by order (plain, mirrored; first is A then B), last = repeats: 2076 1898 33647724 5968719 2593141 565933 | 0
+target 368: hard A states 164838 (82469 after mirror), complete states carried back 1441278300, not cleared by other walks of the same order 43349571, walks tried 59070565, LEFT 0
+== chunk 11
+hard A states 164838, listed B states from value 266, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 11 of 20
+main loop 549 s
+cleared by beam search of width 200, 2000, 20000: 561471 73 0
+cleared by order (plain, mirrored; first is A then B), last = repeats: 1854 1903 31695885 5728133 2568974 558209 | 0
+target 368: hard A states 164838 (82442 after mirror), complete states carried back 1436919682, not cleared by other walks of the same order 41116502, walks tried 56481861, LEFT 0
+== chunk 12
+hard A states 164838, listed B states from value 266, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 12 of 20
+main loop 502 s
+cleared by beam search of width 200, 2000, 20000: 543456 86 1
+cleared by order (plain, mirrored; first is A then B), last = repeats: 2041 1952 32170610 5956770 2613162 555748 | 0
+target 368: hard A states 164838 (82434 after mirror), complete states carried back 1440411527, not cleared by other walks of the same order 41843826, walks tried 57429803, LEFT 0
+== chunk 13
+hard A states 164838, listed B states from value 266, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 13 of 20
+main loop 501 s
+cleared by beam search of width 200, 2000, 20000: 553456 124 0
+cleared by order (plain, mirrored; first is A then B), last = repeats: 2059 1892 29831149 5623896 2574725 558221 | 0
+target 368: hard A states 164838 (82396 after mirror), complete states carried back 1442584008, not cleared by other walks of the same order 39145522, walks tried 54379127, LEFT 0
+== chunk 14
+hard A states 164838, listed B states from value 266, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 14 of 20
+main loop 473 s
+cleared by beam search of width 200, 2000, 20000: 521786 96 0
+cleared by order (plain, mirrored; first is A then B), last = repeats: 1990 1907 31088371 5686004 2442703 538642 | 0
+target 368: hard A states 164838 (82386 after mirror), complete states carried back 1438907196, not cleared by other walks of the same order 40281499, walks tried 55095740, LEFT 0
+== chunk 15
+hard A states 164838, listed B states from value 266, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 15 of 20
+main loop 502 s
+cleared by beam search of width 200, 2000, 20000: 507967 74 0
+cleared by order (plain, mirrored; first is A then B), last = repeats: 1974 1901 30351114 5632633 2542929 521550 | 0
+target 368: hard A states 164838 (82349 after mirror), complete states carried back 1431053013, not cleared by other walks of the same order 39560142, walks tried 54400889, LEFT 0
+== chunk 16
+hard A states 164839, listed B states from value 266, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 16 of 20
+main loop 505 s
+cleared by beam search of width 200, 2000, 20000: 541581 111 4
+cleared by order (plain, mirrored; first is A then B), last = repeats: 1984 1968 30969077 5947345 2635109 549273 | 0
+target 368: hard A states 164839 (82348 after mirror), complete states carried back 1436992080, not cleared by other walks of the same order 40646452, walks tried 56238090, LEFT 0
+== chunk 17
+hard A states 164839, listed B states from value 266, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 17 of 20
+main loop 528 s
+cleared by beam search of width 200, 2000, 20000: 536936 265 23
+cleared by order (plain, mirrored; first is A then B), last = repeats: 2455 2158 30390416 5616395 2523095 536938 | 0
+target 368: hard A states 164839 (82398 after mirror), complete states carried back 1436606116, not cleared by other walks of the same order 39608681, walks tried 54588810, LEFT 0
+== chunk 18
+hard A states 164838, listed B states from value 266, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 18 of 20
+main loop 483 s
+cleared by beam search of width 200, 2000, 20000: 533323 93 0
+cleared by order (plain, mirrored; first is A then B), last = repeats: 1855 1807 32235865 5867826 2559275 527969 | 0
+target 368: hard A states 164838 (82419 after mirror), complete states carried back 1442699315, not cleared by other walks of the same order 41728013, walks tried 56981831, LEFT 0
+== chunk 19
+hard A states 164838, listed B states from value 266, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 19 of 20
+main loop 525 s
+cleared by beam search of width 200, 2000, 20000: 579403 241 9
+cleared by order (plain, mirrored; first is A then B), last = repeats: 2095 1942 31517369 5915034 2616230 562535 | 0
+target 368: hard A states 164838 (82378 after mirror), complete states carried back 1447810611, not cleared by other walks of the same order 41194858, walks tried 56946312, LEFT 0

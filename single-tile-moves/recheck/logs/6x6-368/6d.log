@@ -1,0 +1,135 @@
+value 181 states 12
+value 182 states 15
+value 183 states 8
+value 184 states 8
+value 185 states 20
+value 186 states 44
+value 187 states 98
+value 188 states 157
+value 189 states 302
+value 190 states 429
+value 191 states 822
+value 192 states 1321
+value 193 states 2522
+value 194 states 3702
+value 195 states 6868
+value 196 states 10147
+value 197 states 18486
+value 198 states 26851
+value 199 states 47750
+value 200 states 67819
+value 201 states 118026
+value 202 states 165286
+value 203 states 281476
+value 204 states 386014
+value 205 states 636846
+value 206 states 851239
+value 207 states 1358194
+value 208 states 1770399
+value 209 states 2730722
+value 210 states 3471667
+value 211 states 5182522
+value 212 states 6436771
+value 213 states 9327036
+value 214 states 11353419
+value 215 states 16004204
+value 216 states 19133837
+value 217 states 26302566
+value 218 states 30926791
+value 219 states 41549070
+value 220 states 48122629
+value 221 states 63294116
+value 222 states 72185313
+value 223 states 93015840
+value 224 states 104390617
+value 225 states 131811112
+value 226 states 145485689
+value 227 states 180086760
+value 228 states 195315014
+value 229 states 236899280
+value 230 states 252397911
+value 231 states 300100236
+value 232 states 314056688
+value 233 states 366159068
+value 234 states 376366825
+value 235 states 430404994
+value 236 states 434296194
+value 237 states 487150536
+value 238 states 482215385
+value 239 states 530504950
+value 240 states 514616012
+value 241 states 555074310
+value 242 states 527127372
+value 243 states 557371956
+value 244 states 517737225
+value 245 states 536887626
+value 246 states 487317064
+value 247 states 495561774
+value 248 states 439000968
+value 249 states 437712022
+value 250 states 377846199
+value 251 states 369272350
+value 252 states 310142942
+value 253 states 297057768
+value 254 states 242253603
+value 255 states 227288276
+value 256 states 179580414
+value 257 states 164954248
+value 258 states 125956032
+value 259 states 113075896
+value 260 states 83102338
+value 261 states 72864664
+value 262 states 51374759
+value 263 states 43893348
+value 264 states 29485130
+value 265 states 24487584
+value 266 states 15590946
+value 267 states 12551018
+value 268 states 7474792
+value 269 states 5797866
+value 270 states 3173056
+value 271 states 2362680
+value 272 states 1141155
+value 273 states 811352
+value 274 states 334883
+value 275 states 226254
+value 276 states 69429
+value 277 states 39342
+value 278 states 7350
+value 279 states 3148
+value 280 states 150
+value 281 states 76
+value 282 states 0
+total 13253058000 expected 13253058000 ALL REACHED
+MAX 281
+W 1 281
+W 2 280
+W 3 279
+W 6 281
+W 7 280
+W 8 279
+W 9 278
+W 10 277
+W 11 278
+W 12 280
+W 13 279
+W 14 278
+W 15 277
+W 16 276
+W 17 277
+W 18 279
+W 19 278
+W 20 277
+W 21 278
+W 22 277
+W 23 276
+W 25 277
+W 26 276
+W 27 277
+W 28 276
+W 29 277
+W 31 278
+W 32 277
+W 33 276
+W 34 277
+W 35 278

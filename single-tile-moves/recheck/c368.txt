@@ -1,0 +1,2 @@
+3 4 5 24 30|tmp/c/r182_0126LB_6.log|tmp/c/r182_345HN-0126LB_6;0 1 2 6 12 18|w6.txt|tmp/c/r182_0126LB_6
+0 1 2 3 6|tmp/c/r182_45LBHN_6.log|tmp/c/r182_01236-45LBHN_6;4 5 12 18 24 30|w6.txt|tmp/c/r182_45LBHN_6
