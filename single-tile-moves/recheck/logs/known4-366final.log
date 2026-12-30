@@ -1,0 +1,32 @@
+## tmp/j366_12f, second part listed from 0, plain then with BEAM=1 1 1
+total 5765760 expected 5765760 ALL REACHED
+MAX 78
+MAX 96
+0 1;2 4 8 1 ['MAX 68']
+0 1;2 4 8 0 ['MAX 96']
+target 72: hard A states 40239 (20182 after mirror), complete states carried back 926488, not cleared by other walks of the same order 656985, walks tried 1177158, LEFT 391958
+target 72 exact states above 10728 listed 391958 with mirrors 780930 MISSED 0 listed value below exact 0
+## tmp/j366_12f, second part listed from 34, plain then with BEAM=1 1 1
+total 5765760 expected 5765760 ALL REACHED
+MAX 78
+MAX 96
+0 1;2 4 8 1 ['MAX 68']
+0 1;2 4 8 0 ['MAX 96']
+target 72: hard A states 40239 (20182 after mirror), complete states carried back 925341, not cleared by other walks of the same order 655765, walks tried 1175609, LEFT 392109
+target 72 exact states above 10728 listed 392109 with mirrors 781156 MISSED 0 listed value below exact 0
+## tmp/j366run, second part listed from 0, plain then with BEAM=1 1 1
+total 5765760 expected 5765760 ALL REACHED
+MAX 78
+MAX 96
+0 1;2 4 8 1 ['MAX 68']
+0 1;2 4 8 0 ['MAX 96']
+target 72: hard A states 40239 (20182 after mirror), complete states carried back 925664, not cleared by other walks of the same order 323991, walks tried 619662, LEFT 256188
+target 72 exact states above 10728 listed 256188 with mirrors 510270 MISSED 0 listed value below exact 0
+## tmp/j366run, second part listed from 34, plain then with BEAM=1 1 1
+total 5765760 expected 5765760 ALL REACHED
+MAX 78
+MAX 96
+0 1;2 4 8 1 ['MAX 68']
+0 1;2 4 8 0 ['MAX 96']
+target 72: hard A states 40239 (20182 after mirror), complete states carried back 925376, not cleared by other walks of the same order 325715, walks tried 622929, LEFT 257733
+target 72 exact states above 10728 listed 257733 with mirrors 513230 MISSED 0 listed value below exact 0

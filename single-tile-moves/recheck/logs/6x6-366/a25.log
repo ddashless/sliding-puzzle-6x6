@@ -1,0 +1,30 @@
+hard A states 90, listed B states from value 260, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 25 of 40
+first-part walks 47104, lookups 18224564021
+thread seconds: filter 556 of which making walks 0, solving 9
+main loop 156 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 0 0 | 0
+target 366: hard A states 90 (46 after mirror), complete states carried back 259911628, not cleared by other walks of the same order 12235361, walks tried 0, LEFT 12235361
+SOLVE target 366: states read 12235361, walks tried 46946425, by beam 439191 74659 15178 1593, LEFT 85, 742 s, thread seconds in beams 376 437 663 937
+== width 10000 depth 80 orders c368.txt
+tested 85, still above 366: 60, 44.3 s, nodes 94580223 walks 18362572
+results: 363:1 365:17 366:7 367:49 368:10 369:1
+depth of success, by tens: 10:1 20:14 30:9 40:1
+== width 30000 depth 100 orders c368.txt
+tested 60, still above 366: 11, 62.5 s, nodes 128613995 walks 26192911
+results: 365:39 366:10 367:11
+depth of success, by tens: 10:1 20:24 30:7 40:6 50:3 70:2 80:1 90:2 100:3
+== width 60000 depth 120 orders c368a.txt
+tested 11, still above 366: 3, 36.4 s, nodes 78445843 walks 14175144
+results: 363:1 365:7 367:3
+depth of success, by tens: 20:3 30:1 70:1 80:2 90:1
+== width 60000 depth 120 orders c368b.txt
+tested 3, still above 366: 2, 19.7 s, nodes 26166160 walks 5113348
+results: 365:1 367:2
+depth of success, by tens: 20:1
+== width 200000 depth 120 orders c368a.txt
+tested 2, still above 366: 0, 20.5 s, nodes 10189566 walks 3680687
+results: 365:2
+depth of success, by tens: 30:2
+DONE, left 0

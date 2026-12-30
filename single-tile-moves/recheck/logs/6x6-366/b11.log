@@ -1,0 +1,18 @@
+hard A states 1443, listed B states from value 264, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 11 of 40
+first-part walks 735040, lookups 90995182967
+thread seconds: filter 607 of which making walks 4, solving 158
+main loop 198 s
+cleared by order (plain, mirrored; first is A then B), last = repeats: 0 0 | 0
+target 366: hard A states 1443 (719 after mirror), complete states carried back 1000352695, not cleared by other walks of the same order 69728117, walks tried 0, LEFT 69728117
+SOLVE target 366: states read 69728117, walks tried 137705644, by beam 639225 82028 10784 533, LEFT 6, 844 s, thread seconds in beams 633 495 403 249
+== width 10000 depth 80 orders c368.txt
+tested 6, still above 366: 3, 3.1 s, nodes 4695112 walks 1125535
+results: 364:1 365:1 366:1 367:3
+depth of success, by tens: 20:3
+== width 30000 depth 100 orders c368.txt
+tested 3, still above 366: 0, 2.0 s, nodes 1238286 walks 506160
+results: 365:3
+depth of success, by tens: 20:3
+DONE, left 0

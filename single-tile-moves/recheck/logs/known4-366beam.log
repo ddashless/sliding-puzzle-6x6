@@ -1,0 +1,14 @@
+target 76: hard A states 33189 (16645 after mirror), complete states carried back 458077, not cleared by other walks of the same order 94850, walks tried 175635, LEFT 65809
+target 76 exact states above 66 listed 65809 with mirrors 130831 MISSED 0 listed value below exact 0
+sample: true exceptions 37 others 4000
+== SOLVE mode
+SOLVE target 76: states read 4037, walks tried 7958, by beam 1990 1019 687 78, LEFT 39, 61 s, thread seconds in beams 1 4 15 41
+target 76 exact states above 66 listed 39 with mirrors 70 MISSED 0 listed value below exact 0
+== wide search 1000 60 1000
+tested 39, still above 76: 39, 0.5 s, nodes 3168739 walks 1050415
+results: 77:28 78:9 79:1 80:1
+target 76 exact states above 66 listed 39 with mirrors 70 MISSED 0 listed value below exact 0
+== wide search 10000 80 10000
+tested 39, still above 76: 39, 8.0 s, nodes 37371400 walks 14551244
+results: 77:28 78:9 79:1 80:1
+target 76 exact states above 66 listed 39 with mirrors 70 MISSED 0 listed value below exact 0

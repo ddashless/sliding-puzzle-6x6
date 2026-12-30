@@ -1,0 +1,186 @@
+mirror used; S1 max 95 (1402410240 states), S2+rest max 297 (13253058000 states), plain sum 392, target 364, 236s
+note: top table value is open ended
+best-T -10: 2
+best-T -8: 9
+best-T -6: 156
+best-T -4: 1504
+best-T -2: 7019
+best-T 0: 39436
+best-T 2: 1707
+best-T 4: 162
+best-T 6: 5
+redo: 50000 positions, 57167 beams, still OPEN 1874, 324s
+mirror used; S1 max 95 (1402410240 states), S2+rest max 297 (13253058000 states), plain sum 392, target 364, 244s
+note: top table value is open ended
+best-T -11: 1
+best-T -9: 2
+best-T -8: 5
+best-T -7: 65
+best-T -6: 57
+best-T -5: 633
+best-T -4: 450
+best-T -3: 3686
+best-T -2: 2510
+best-T -1: 25678
+best-T 0: 14221
+best-T 1: 1435
+best-T 2: 992
+best-T 3: 136
+best-T 4: 114
+best-T 5: 12
+best-T 6: 3
+redo: 50000 positions, 60177 beams, still OPEN 2692, 327s
+mirror used; S1 max 95 (1402410240 states), S2+rest max 297 (13253058000 states), plain sum 392, target 364, 211s
+note: top table value is open ended
+best-T -11: 1
+best-T -9: 16
+best-T -7: 137
+best-T -5: 1133
+best-T -3: 5831
+best-T -1: 39533
+best-T 1: 2884
+best-T 3: 431
+best-T 5: 34
+redo: 50000 positions, 62257 beams, still OPEN 3349, 301s
+mirror used; S1 max 95 (1402410240 states), S2+rest max 297 (13253058000 states), plain sum 392, target 364, 243s
+note: top table value is open ended
+best-T -9: 4
+best-T -8: 2
+best-T -7: 85
+best-T -6: 55
+best-T -5: 897
+best-T -4: 430
+best-T -3: 4899
+best-T -2: 1650
+best-T -1: 32122
+best-T 0: 6360
+best-T 1: 2728
+best-T 2: 185
+best-T 3: 537
+best-T 4: 5
+best-T 5: 36
+best-T 6: 1
+best-T 7: 4
+redo: 50000 positions, 62114 beams, still OPEN 3496, 337s
+mirror used; S1 max 95 (1402410240 states), S2+rest max 297 (13253058000 states), plain sum 392, target 364, 229s
+note: top table value is open ended
+best-T -9: 3
+best-T -8: 1
+best-T -7: 147
+best-T -6: 44
+best-T -5: 1190
+best-T -4: 477
+best-T -3: 4851
+best-T -2: 1823
+best-T -1: 27959
+best-T 0: 10014
+best-T 1: 2340
+best-T 2: 726
+best-T 3: 338
+best-T 4: 74
+best-T 5: 12
+best-T 6: 1
+redo: 50000 positions, 57416 beams, still OPEN 3491, 316s
+mirror used; S1 max 95 (1402410240 states), S2+rest max 297 (13253058000 states), plain sum 392, target 364, 237s
+note: top table value is open ended
+best-T -9: 9
+best-T -8: 2
+best-T -7: 163
+best-T -6: 32
+best-T -5: 1277
+best-T -4: 323
+best-T -3: 4944
+best-T -2: 1873
+best-T -1: 25716
+best-T 0: 13466
+best-T 1: 1420
+best-T 2: 565
+best-T 3: 153
+best-T 4: 50
+best-T 5: 5
+best-T 6: 2
+redo: 50000 positions, 58574 beams, still OPEN 2195, 329s
+mirror used; S1 max 95 (1402410240 states), S2+rest max 297 (13253058000 states), plain sum 392, target 364, 229s
+note: top table value is open ended
+best-T -9: 9
+best-T -8: 2
+best-T -7: 111
+best-T -6: 40
+best-T -5: 1230
+best-T -4: 281
+best-T -3: 5845
+best-T -2: 992
+best-T -1: 35239
+best-T 0: 4013
+best-T 1: 1900
+best-T 2: 130
+best-T 3: 197
+best-T 4: 7
+best-T 5: 4
+redo: 50000 positions, 58248 beams, still OPEN 2238, 323s
+mirror used; S1 max 95 (1402410240 states), S2+rest max 297 (13253058000 states), plain sum 392, target 364, 230s
+note: top table value is open ended
+best-T -11: 2
+best-T -9: 22
+best-T -7: 152
+best-T -6: 1
+best-T -5: 1333
+best-T -4: 78
+best-T -3: 6121
+best-T -2: 404
+best-T -1: 36198
+best-T 0: 2960
+best-T 1: 2177
+best-T 2: 233
+best-T 3: 279
+best-T 4: 27
+best-T 5: 13
+redo: 50000 positions, 58156 beams, still OPEN 2729, 312s
+mirror used; S1 max 95 (1402410240 states), S2+rest max 297 (13253058000 states), plain sum 392, target 364, 246s
+note: top table value is open ended
+best-T -11: 2
+best-T -9: 23
+best-T -7: 208
+best-T -5: 1629
+best-T -3: 7080
+best-T -1: 37974
+best-T 1: 2661
+best-T 3: 402
+best-T 5: 21
+redo: 50000 positions, 57687 beams, still OPEN 3084, 324s
+mirror used; S1 max 95 (1402410240 states), S2+rest max 297 (13253058000 states), plain sum 392, target 364, 255s
+note: top table value is open ended
+best-T -9: 13
+best-T -7: 127
+best-T -6: 25
+best-T -5: 1057
+best-T -4: 219
+best-T -3: 5191
+best-T -2: 1199
+best-T -1: 31001
+best-T 0: 7269
+best-T 1: 2939
+best-T 2: 322
+best-T 3: 578
+best-T 4: 24
+best-T 5: 35
+best-T 7: 1
+redo: 50000 positions, 59443 beams, still OPEN 3899, 339s
+mirror used; S1 max 95 (1402410240 states), S2+rest max 297 (13253058000 states), plain sum 392, target 364, 217s
+note: top table value is open ended
+best-T -9: 5
+best-T -8: 2
+best-T -7: 66
+best-T -6: 22
+best-T -5: 526
+best-T -4: 225
+best-T -3: 3453
+best-T -2: 1185
+best-T -1: 26710
+best-T 0: 8592
+best-T 1: 2095
+best-T 2: 636
+best-T 3: 295
+best-T 4: 61
+best-T 5: 4
+redo: 43877 positions, 56113 beams, still OPEN 3091, 296s

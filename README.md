@@ -1,14 +1,14 @@
-# 6x6 sliding puzzle: 368 moves are always enough
+# 6x6 sliding puzzle: 366 moves are always enough
 
 One move slides one tile into the empty cell. The solved position has the empty cell in the bottom right corner. There are 35 tiles.
 
 | Metric | Bound | Previously listed | Here | Proof | In Lean 4 |
 |---|---|---|---|---|---|
-| Single-tile moves | upper | 382 | **368** | [single-tile-moves/PROOF.md](single-tile-moves/PROOF.md) | no |
+| Single-tile moves | upper | 382 | **366** | [single-tile-moves/PROOF.md](single-tile-moves/PROOF.md) | no |
 
 The listed values are the ones in the [God's Algorithm table](https://www.speedsolving.com/wiki/index.php/God%27s_Algorithm) of the speedsolving.com wiki. We have no new lower bound; the listed one is 230.
 
-**Status.** The whole case list was searched in full by two separately written sets of programs, on top of the published 5x5 bound. This is a computer proof. Nobody outside has reviewed it. The programs and this text were written with an AI system. Nothing here is checked in Lean.
+**Status.** The whole list of cases was searched in full by two separately written sets of programs, on top of the published 5x5 bound. This is a computer proof. Nobody outside has reviewed it. The programs and this text were written with an AI system. Nothing here is checked in Lean.
 
 **The bound relies on a published result that was not rerun here:** the 5x5 puzzle can always be solved in 182 moves (Johan de Ruiter, see [Credits](#credits)). If that number were wrong, the bound would fall with it.
 

@@ -1,0 +1,10 @@
+hard A states 175078, listed B states from value 266, mirror 1
+at 0: listed 0 second look 0 left 0
+chunk 5 of 40
+first-part walks 16616096, lookups 47071150269
+thread seconds: filter 804 of which making walks 87, solving 1209
+main loop 513 s
+cleared by beam search of width 20, 100, 1000, 10000: 287243 32464 2915 47
+cleared by order (plain, mirrored; first is A then B), last = repeats: 187 200 15319208 3907561 2394137 666969 | 467396
+target 366: hard A states 175078 (87568 after mirror), complete states carried back 1921854769, not cleared by other walks of the same order 23078327, walks tried 52371972, LEFT 0
+DONE, left 0

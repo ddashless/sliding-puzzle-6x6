@@ -1,0 +1,15 @@
+mirror used; S1 max 95 (1402410240 states), S2+rest max 297 (13253058000 states), plain sum 392, target 364, 206s
+note: top table value is open ended
+best-T -5: 11
+best-T -4: 2
+best-T -3: 593
+best-T -2: 133
+best-T -1: 22407
+best-T 0: 5471
+best-T 1: 2987
+best-T 2: 415
+best-T 3: 105
+best-T 4: 10
+best-T 5: 3
+best-T 6: 1
+redo: 32138 positions, 43044 beams, still OPEN 3521, 774s

@@ -1,7 +1,10 @@
-target 88: S1 states 524117, 274215 of them with bad pairs, pairs 28430321, lookups 2031535768, hard 2303824 (347163248 walks), OPEN 1053034, 117s
-open 1053034 truly above 88: 5773 missed by pair2 (must be 0): 0
-target 88: S1 states 43613, 43555 of them with bad pairs, pairs 148978509, lookups 31430881102, hard 29538998 (6582799303 walks), OPEN 25073389, 911s
-open 25073389 truly above 88: 5773 missed by pair2 (must be 0): 0
-redo: 5773 positions, 116730060 walks, still OPEN 5773, 26s
-redo: 5773 positions, 116730060 walks, still OPEN 5773, 16s
-redo: 5773 positions, 116730060 walks, still OPEN 5773, 38s
+split 0,1,2,3/4,8,12
+target 88: S1 states 524117, 274238 of them with bad pairs, pairs 28444680, lookups 1154042853, hard 2997251 (143330269 walks), OPEN 1428732, 146s
+open 1428732 truly above 88: 5773 missed (must be 0): 0
+split 0,1,4/2,3,8,12
+target 88: S1 states 21877, 21847 of them with bad pairs, pairs 74773202, lookups 7158351944, hard 18903624 (717706492 walks), OPEN 10338162, 575s
+open 10338162 truly above 88: 5773 missed (must be 0): 0
+beam, split 0,1,2,3/4,8,12, only the 5773
+redo: 5773 positions, 11546 beams, still OPEN 5773, 90s
+beam, split 0,1,4/2,3,8,12, only the 5773
+redo: 5773 positions, 11546 beams, still OPEN 5773, 69s
